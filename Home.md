@@ -1,5 +1,3 @@
-Welcome to the EventtusTest wiki!
-
 
 Eventtus StartUp iOS Task in Swift
 
